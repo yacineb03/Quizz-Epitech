@@ -1,0 +1,1022 @@
+[
+  {
+    "category": "SQL (MySQL / SQLite)",
+    "questions": [
+      {
+        "question": "À quoi sert une base de données ?",
+        "option": [
+          "Styliser un site",
+          "Stocker des données",
+          "Créer des animations",
+          "Compiler du code"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Que signifie SQL ?",
+        "option": [
+          "Structured Query Language",
+          "Simple Query Language",
+          "Style Query List",
+          "System Query Logic"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "Quelle commande permet de récupérer des données ?",
+        "option": [
+          "GET",
+          "SELECT",
+          "FETCH",
+          "READ"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Quelle clause permet de filtrer les résultats ?",
+        "option": [
+          "ORDER BY",
+          "WHERE",
+          "LIMIT",
+          "GROUP"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Quelle commande ajoute une ligne ?",
+        "option": [
+          "ADD",
+          "INSERT",
+          "APPEND",
+          "CREATE"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Quelle commande modifie une donnée ?",
+        "option": [
+          "SET",
+          "CHANGE",
+          "UPDATE",
+          "ALTER"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "question": "Quelle commande supprime une table ?",
+        "option": [
+          "DELETE",
+          "DROP",
+          "REMOVE",
+          "CLEAR"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "ORDER BY sert à ?",
+        "option": [
+          "Filtrer",
+          "Trier",
+          "Supprimer",
+          "Limiter"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "LIMIT sert à ?",
+        "option": [
+          "Trier",
+          "Limiter les résultats",
+          "Filtrer",
+          "Grouper"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Quelle commande supprime une ligne ?",
+        "option": [
+          "DROP",
+          "REMOVE",
+          "DELETE",
+          "CLEAR"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "question": "DISTINCT sert à ?",
+        "option": [
+          "Éviter les doublons",
+          "Trier",
+          "Filtrer",
+          "Compter"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "GROUP BY sert à ?",
+        "option": [
+          "Trier",
+          "Grouper",
+          "Filtrer",
+          "Limiter"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "COUNT() permet de ?",
+        "option": [
+          "Additionner",
+          "Compter",
+          "Filtrer",
+          "Trier"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Quelle jointure est la plus utilisée ?",
+        "option": [
+          "LEFT JOIN",
+          "RIGHT JOIN",
+          "INNER JOIN",
+          "FULL JOIN"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "question": "PRIMARY KEY est ?",
+        "option": [
+          "Une clé unique",
+          "Une clé étrangère",
+          "Un index",
+          "Un champ texte"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "FOREIGN KEY sert à ?",
+        "option": [
+          "Relier des tables",
+          "Supprimer",
+          "Trier",
+          "Afficher"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "VARCHAR stocke ?",
+        "option": [
+          "Un nombre",
+          "Un texte",
+          "Une date",
+          "Un booléen"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "INT stocke ?",
+        "option": [
+          "Un texte",
+          "Un nombre entier",
+          "Un float",
+          "Une date"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "ALTER TABLE sert à ?",
+        "option": [
+          "Supprimer une table",
+          "Modifier la structure",
+          "Lire des données",
+          "Créer une DB"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "SQLite est ?",
+        "option": [
+          "Un serveur",
+          "Un fichier local",
+          "Une API",
+          "Un framework"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "MySQL est ?",
+        "option": [
+          "Un langage",
+          "Un SGBD",
+          "Un framework",
+          "Un frontend"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "BETWEEN sert à ?",
+        "option": [
+          "Trier",
+          "Filtrer une plage",
+          "Supprimer",
+          "Grouper"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "SELECT retourne ?",
+        "option": [
+          "Des lignes",
+          "Du CSS",
+          "Du JS",
+          "Des fichiers"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "Une requête SQL se termine par ?",
+        "option": [
+          ".",
+          ":",
+          ";",
+          ","
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "question": "Une base relationnelle contient ?",
+        "option": [
+          "Des fichiers",
+          "Des tables",
+          "Des routes",
+          "Des composants"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "category": "Tailwind CSS",
+    "questions": [
+      {
+        "question": "Tailwind CSS sert à ?",
+        "option": [
+          "Backend",
+          "Styliser une interface",
+          "Créer une API",
+          "Gérer une DB"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Tailwind est basé sur ?",
+        "option": [
+          "Components",
+          "Utility-first",
+          "Bootstrap",
+          "Material"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Quelle classe ajoute une marge ?",
+        "option": [
+          "p-4",
+          "m-4",
+          "flex",
+          "grid"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Quelle classe ajoute un padding ?",
+        "option": [
+          "m-4",
+          "p-4",
+          "gap-4",
+          "space-4"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Quelle classe centre le texte ?",
+        "option": [
+          "center",
+          "text-center",
+          "align-center",
+          "justify"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "flex sert à ?",
+        "option": [
+          "Grille",
+          "Flexbox",
+          "Texte",
+          "Position"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "grid sert à ?",
+        "option": [
+          "Flexbox",
+          "Grille",
+          "Position",
+          "Animation"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "rounded sert à ?",
+        "option": [
+          "Bordures arrondies",
+          "Ombre",
+          "Padding",
+          "Couleur"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "shadow sert à ?",
+        "option": [
+          "Ombre",
+          "Couleur",
+          "Texte",
+          "Position"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "bg-red-500 change ?",
+        "option": [
+          "Texte",
+          "Fond",
+          "Bordure",
+          "Ombre"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "text-blue-500 change ?",
+        "option": [
+          "Fond",
+          "Texte",
+          "Padding",
+          "Marge"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "md: sert à ?",
+        "option": [
+          "Mobile",
+          "Responsive",
+          "Animation",
+          "JS"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "lg: correspond à ?",
+        "option": [
+          "Petit écran",
+          "Grand écran",
+          "Mobile",
+          "Tablette"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "hidden fait ?",
+        "option": [
+          "Cache l’élément",
+          "Supprime",
+          "Anime",
+          "Centre"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "font-bold sert à ?",
+        "option": [
+          "Italique",
+          "Gras",
+          "Souligné",
+          "Petit"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "hover: sert à ?",
+        "option": [
+          "Mobile",
+          "Interaction",
+          "Responsive",
+          "JS"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "items-center aligne ?",
+        "option": [
+          "Horizontal",
+          "Vertical",
+          "Texte",
+          "Grille"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "justify-center aligne ?",
+        "option": [
+          "Horizontal",
+          "Vertical",
+          "Texte",
+          "Position"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "gap-4 sert à ?",
+        "option": [
+          "Marge",
+          "Espace entre éléments",
+          "Padding",
+          "Border"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "cursor-pointer sert à ?",
+        "option": [
+          "Cliquable",
+          "Masquer",
+          "Animer",
+          "Bloquer"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "Tailwind s’écrit dans ?",
+        "option": [
+          "JS",
+          "HTML",
+          "PHP",
+          "SQL"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Tailwind remplace ?",
+        "option": [
+          "CSS classique",
+          "HTML",
+          "JS",
+          "PHP"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "Tailwind est ?",
+        "option": [
+          "Langage",
+          "Framework CSS",
+          "Backend",
+          "DB"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Responsive signifie ?",
+        "option": [
+          "Interactif",
+          "Adapté aux écrans",
+          "Rapide",
+          "Animé"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Tailwind est utile pour ?",
+        "option": [
+          "Coder vite",
+          "Compiler",
+          "Créer DB",
+          "API"
+        ],
+        "correctAnswer": 0
+      }
+    ]
+  },
+  {
+    "category": "PHP",
+    "questions": [
+      {
+        "question": "PHP est utilisé pour ?",
+        "option": [
+          "Frontend",
+          "Backend",
+          "Design",
+          "Animation"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "PHP s’exécute ?",
+        "option": [
+          "Navigateur",
+          "Serveur",
+          "Client",
+          "API"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Quelle balise démarre PHP ?",
+        "option": [
+          "<php>",
+          "<?php",
+          "<script>",
+          "<?"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Une variable commence par ?",
+        "option": [
+          "#",
+          "$",
+          "@",
+          "&"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "echo sert à ?",
+        "option": [
+          "Afficher",
+          "Calculer",
+          "Boucler",
+          "Importer"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "PHP peut générer ?",
+        "option": [
+          "HTML",
+          "JSON",
+          "CSS",
+          "Toutes"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "question": "$_POST sert à ?",
+        "option": [
+          "Envoyer",
+          "Récupérer formulaire",
+          "Afficher",
+          "Stocker"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "$_GET passe les données ?",
+        "option": [
+          "Par URL",
+          "Par serveur",
+          "Par DB",
+          "Par session"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "json_encode fait ?",
+        "option": [
+          "Encode JSON",
+          "Décode JSON",
+          "Parse",
+          "Stocke"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "json_decode fait ?",
+        "option": [
+          "Encode",
+          "Décode",
+          "Affiche",
+          "Supprime"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "PHP est ?",
+        "option": [
+          "Typé strict",
+          "Faiblement typé",
+          "Non typé",
+          "Compilé"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Une session sert à ?",
+        "option": [
+          "Stockage temporaire",
+          "Styliser",
+          "Compiler",
+          "Router"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "session_start() sert à ?",
+        "option": [
+          "Détruire",
+          "Démarrer session",
+          "Créer DB",
+          "Afficher"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "include sert à ?",
+        "option": [
+          "Importer fichier",
+          "Compiler",
+          "Afficher",
+          "Boucler"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "require diffère car ?",
+        "option": [
+          "Plus rapide",
+          "Bloque si erreur",
+          "Optionnel",
+          "Stylise"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "PDO sert à ?",
+        "option": [
+          "JS",
+          "DB",
+          "CSS",
+          "HTML"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "isset() vérifie ?",
+        "option": [
+          "Type",
+          "Existence",
+          "Valeur",
+          "Nombre"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "empty() vérifie ?",
+        "option": [
+          "Vide",
+          "Type",
+          "Existence",
+          "Nombre"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "PHP peut sécuriser ?",
+        "option": [
+          "Formulaires",
+          "SQL",
+          "Sessions",
+          "Toutes"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "question": "Une API PHP renvoie souvent ?",
+        "option": [
+          "HTML",
+          "JSON",
+          "CSS",
+          "JS"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "PHP communique avec ?",
+        "option": [
+          "MySQL",
+          "SQLite",
+          "Les deux",
+          "Aucun"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "question": "PHP est côté ?",
+        "option": [
+          "Client",
+          "Serveur",
+          "Navigateur",
+          "UI"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Un fichier PHP finit par ?",
+        "option": [
+          ".js",
+          ".html",
+          ".php",
+          ".css"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "question": "exit() sert à ?",
+        "option": [
+          "Afficher",
+          "Arrêter le script",
+          "Boucler",
+          "Importer"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "PHP fait partie du ?",
+        "option": [
+          "Frontend",
+          "Backend",
+          "Design",
+          "DevOps"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  },
+  {
+    "category": "JavaScript (JS)",
+    "questions": [
+      {
+        "question": "JavaScript sert à ?",
+        "option": [
+          "Styliser",
+          "Interactivité",
+          "DB",
+          "Serveur"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "JS s’exécute dans ?",
+        "option": [
+          "Serveur",
+          "Navigateur",
+          "DB",
+          "OS"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "console.log sert à ?",
+        "option": [
+          "Afficher UI",
+          "Debug",
+          "Styliser",
+          "Boucler"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "let sert à ?",
+        "option": [
+          "Constante",
+          "Variable",
+          "Fonction",
+          "Classe"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "const sert à ?",
+        "option": [
+          "Variable modifiable",
+          "Constante",
+          "Boucle",
+          "Classe"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "=== signifie ?",
+        "option": [
+          "Égal",
+          "Égal strict",
+          "Affectation",
+          "Addition"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Une fonction sert à ?",
+        "option": [
+          "Stocker",
+          "Réutiliser",
+          "Styliser",
+          "Compiler"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "addEventListener sert à ?",
+        "option": [
+          "Créer variable",
+          "Écouter événement",
+          "Afficher",
+          "Supprimer"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "DOM signifie ?",
+        "option": [
+          "Document Object Model",
+          "Data Object Map",
+          "Design Object Mode",
+          "None"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "querySelector sert à ?",
+        "option": [
+          "Créer",
+          "Sélectionner",
+          "Supprimer",
+          "Styliser"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Un tableau est ?",
+        "option": [
+          "Array",
+          "Object",
+          "Function",
+          "Class"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "push() fait ?",
+        "option": [
+          "Supprime",
+          "Ajoute",
+          "Trie",
+          "Filtre"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "JSON est ?",
+        "option": [
+          "Langage",
+          "Format de données",
+          "Framework",
+          "DB"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "fetch sert à ?",
+        "option": [
+          "UI",
+          "Requête HTTP",
+          "DB",
+          "CSS"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "then() est lié à ?",
+        "option": [
+          "Promise",
+          "Boucle",
+          "Condition",
+          "Classe"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "async/await sert à ?",
+        "option": [
+          "Boucle",
+          "Asynchrone",
+          "CSS",
+          "HTML"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "JS backend utilise ?",
+        "option": [
+          "Laravel",
+          "Node.js",
+          "Django",
+          "Flask"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "localStorage sert à ?",
+        "option": [
+          "DB serveur",
+          "Stockage local",
+          "Cookies",
+          "Sessions"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Une erreur JS apparaît dans ?",
+        "option": [
+          "HTML",
+          "Console",
+          "CSS",
+          "PHP"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "JS est sensible à ?",
+        "option": [
+          "Casse",
+          "Indentation",
+          "Espaces",
+          "Commentaires"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "Un objet contient ?",
+        "option": [
+          "Valeurs",
+          "Clé/valeur",
+          "Index",
+          "Fonctions"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Math.random() retourne ?",
+        "option": [
+          "Entier",
+          "Booléen",
+          "Nombre aléatoire",
+          "String"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "question": "JS est indispensable pour ?",
+        "option": [
+          "UX",
+          "DB",
+          "SEO",
+          "CSS"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "Une condition utilise ?",
+        "option": [
+          "if",
+          "for",
+          "while",
+          "switch"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "JS est ?",
+        "option": [
+          "Backend only",
+          "Frontend",
+          "Les deux",
+          "CSS"
+        ],
+        "correctAnswer": 2
+      }
+    ]
+  }
+]
